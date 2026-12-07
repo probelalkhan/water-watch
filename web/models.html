@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add a model | Water Watch</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="shell header-row">
+    <a class="brand" href="https://www.simplifiedcoding.net" aria-label="Simplified Coding home">
+      <img class="symbol symbol-light" src="assets/sc-symbol-light.svg" alt="">
+      <img class="symbol symbol-dark" src="assets/sc-symbol-dark.svg" alt="">
+      <span class="wordmark">simplified<span>coding</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="shell article">
+  <p><a href="/">&larr; Back to Water Watch</a></p>
+  <h1>Add a model</h1>
+  <p class="lead">Water Watch needs an AI model to understand your questions. The model runs on your own computer, so no account and no key are needed.</p>
+
+  <h2>What a model is</h2>
+  <p>A model is one big file that ends in <code>.litertlm</code>. The one we use is Gemma 4 E2B, about 2.4 GB. LiteRT-LM is the small program, installed for you, that keeps models on your computer and runs them.</p>
+
+  <h2>1. Get the model</h2>
+  <p><strong>With internet.</strong> Run this in the project folder. On Windows write <code>py</code> instead of <code>python3</code>.</p>
+  <pre>python3 get_model.py</pre>
+  <p><strong>Already have the file</strong> from a pen drive or a friend? Give its path.</p>
+  <pre>python3 get_model.py ./gemma-4-E2B-it.litertlm</pre>
+
+  <h2>2. Check it is there</h2>
+  <p>Run <code>python3 get_model.py</code> again. It says <code>gemma-4-e2b is already on this computer</code> when the model is in place.</p>
+
+  <h2>3. Start Water Watch again</h2>
+  <p>Press Ctrl+C to stop the app and run <code>python3 start.py</code> again. It starts the model server for you. Reload the page and the model appears in the Model menu.</p>
+
+  <h2>No download possible? Use Gemini instead</h2>
+  <p>Create a free key in Google AI Studio and put it in a file called <code>.env</code> next to <code>README.md</code>. Your questions are then sent to Google.</p>
+  <pre>GEMINI_API_KEY=your-key-here</pre>
+
+  <h2>If something is wrong</h2>
+  <ul>
+    <li><strong>The Model menu is empty.</strong> Run <code>python3 get_model.py</code>. If it downloads, wait for it to finish, then restart the app.</li>
+    <li><strong>Answers are slow.</strong> The first answer loads the model into memory. Later ones are faster.</li>
+    <li><strong>The answer has no tool calls.</strong> Small models sometimes skip a tool. Ask again in simpler words.</li>
+  </ul>
+</main>
+
+<footer class="site-footer">
+  <div class="shell footer-bottom">
+    <span>Built in a Simplified Coding session.</span>
+    <a href="https://www.simplifiedcoding.net">Simplified Coding</a>
+  </div>
+</footer>
+</body>
+</html>

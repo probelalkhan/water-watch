@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water Watch</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="shell header-row">
+    <a class="brand" href="https://www.simplifiedcoding.net" aria-label="Simplified Coding home">
+      <img class="symbol symbol-light" src="assets/sc-symbol-light.svg" alt="">
+      <img class="symbol symbol-dark" src="assets/sc-symbol-dark.svg" alt="">
+      <span class="wordmark">simplified<span>coding</span></span>
+    </a>
+  </div>
+</header>
+
+<main class="shell workspace">
+  <section class="chat" aria-label="Chat">
+    <div class="chat-title">
+      <div>
+        <h1>Water Watch</h1>
+        <p id="lead"></p>
+      </div>
+      <label class="model-picker">
+        <span>Model</span>
+        <select id="model" aria-label="Model that answers"></select>
+      </label>
+    </div>
+    <p class="model-note" id="model-note"></p>
+    <div class="scroller" id="scroller">
+      <div id="thread" aria-live="polite"></div>
+      <div id="starters"></div>
+    </div>
+    <form id="composer">
+      <input id="question" type="text" placeholder="Ask about the river" autocomplete="off" aria-label="Your question">
+      <button type="submit" aria-label="Send">&uarr;</button>
+    </form>
+  </section>
+
+  <aside class="data" aria-label="The data behind the answers">
+    <h2>The river</h2>
+    <div id="chart"></div>
+    <p class="note" id="caption"></p>
+    <h2>How good is it?</h2>
+    <table id="scoreboard"></table>
+    <p class="note" id="score-note"></p>
+  </aside>
+</main>
+
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <div>
+      <a class="brand" href="https://www.simplifiedcoding.net" aria-label="Simplified Coding home">
+        <img class="symbol symbol-light" src="assets/sc-symbol-light.svg" alt="">
+        <img class="symbol symbol-dark" src="assets/sc-symbol-dark.svg" alt="">
+        <span class="wordmark">simplified<span>coding</span></span>
+      </a>
+      <p>Free Android and AI courses by Belal Khan. Built in a Simplified Coding session, so you can build systems like this one.</p>
+    </div>
+    <div>
+      <p class="label">Learn</p>
+      <a href="https://www.simplifiedcoding.net/courses">Courses</a>
+      <a href="https://www.simplifiedcoding.net/posts">Posts</a>
+      <a href="https://www.simplifiedcoding.net/events">Events</a>
+    </div>
+    <div>
+      <p class="label">Belal Khan</p>
+      <a href="https://www.simplifiedcoding.net/belal-khan">About</a>
+      <a href="https://www.youtube.com/@SimplifiedCoding">YouTube</a>
+      <a href="https://www.linkedin.com/in/probelalkhan">LinkedIn</a>
+    </div>
+  </div>
+  <div class="shell footer-bottom">
+    <span id="source"></span>
+    <a href="https://www.simplifiedcoding.net">Simplified Coding</a>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

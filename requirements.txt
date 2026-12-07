@@ -1,0 +1,10 @@
+pandas>=2.2
+numpy>=2.0
+scikit-learn>=1.5
+google-adk==2.16.0
+litellm==1.112.2
+litert-lm==0.20.1
+fastapi
+uvicorn
+python-dotenv
+pytest
